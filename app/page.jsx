@@ -65,6 +65,38 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="story" id="story" aria-labelledby="story-title">
+          <div className="story-inner">
+            <p className="eyebrow">Our story</p>
+            <h2 id="story-title">Wear it like a beginning.</h2>
+            <div className="story-body">
+              <p>
+                LOYTH starts with a name: Aloysius Junior Thomas. Take the heart of the first and the start of the
+                last, and you get a word that never existed before. That&rsquo;s the point.
+              </p>
+              <p>
+                Every one of us carries something we were given. A name, a place, a story that started before we
+                arrived. LOYTH is about what you do with it. You don&rsquo;t have to repeat what came before. You can
+                take the best of it and make something new.
+              </p>
+              <p>
+                London shows you how. Grey mornings, and still colour everywhere: in the people, the music, the way
+                the city keeps reinventing itself. Hope here isn&rsquo;t loud. It&rsquo;s in the ones who get up and
+                go again.
+              </p>
+              <p>
+                So that&rsquo;s what we make. Tracksuits and hoodies for the days you&rsquo;re building something.
+                Heavyweight, so they last. Cut straight, so they stand clean. Made to be lived in while you work on
+                what&rsquo;s next.
+              </p>
+              <p className="story-close">
+                LOYTH is for the first of something. The first step. The first drop. The first time you back yourself.
+              </p>
+            </div>
+            <p className="signature">Aloysius Junior Thomas, Founder</p>
+          </div>
+        </section>
+
         <section className="cta">
           <img src="/brand/loyth-mark-light.svg" alt="" width="56" height="56" />
           <h2>Get on the list</h2>
