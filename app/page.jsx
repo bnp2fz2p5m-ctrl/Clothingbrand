@@ -71,29 +71,30 @@ export default function Home() {
             <h2 id="story-title">Wear it like a beginning.</h2>
             <div className="story-body">
               <p>
-                LOYTH starts with a name: Aloysius Junior Thomas. Take the heart of the first and the start of the
-                last, and you get a word that never existed before. That&rsquo;s the point.
+                It started with a search for one thing: a tracksuit that felt as good as it looked. Most were thin and
+                lost their shape after a few washes. The legs pulled tight at the ankle. The good ones cost a fortune,
+                and still came with a logo that cracked.
               </p>
               <p>
-                Every one of us carries something we were given. A name, a place, a story that started before we
-                arrived. LOYTH is about what you do with it. You don&rsquo;t have to repeat what came before. You can
-                take the best of it and make something new.
+                So LOYTH is starting from scratch, in London. No big backers, no shortcuts. Just one question, asked
+                again and again: how do you make this properly? Fabric by fabric, sample by sample, until it&rsquo;s
+                right.
               </p>
               <p>
-                London shows you how. Grey mornings, and still colour everywhere: in the people, the music, the way
-                the city keeps reinventing itself. Hope here isn&rsquo;t loud. It&rsquo;s in the ones who get up and
-                go again.
+                Because that&rsquo;s what LOYTH believes. Starting from nothing isn&rsquo;t a weakness. It&rsquo;s
+                where everything good begins. London proves it every day: grey mornings, and still colour everywhere,
+                in the people, the music, the way the city keeps reinventing itself. Hope here isn&rsquo;t loud.
+                It&rsquo;s in the ones who get up and go again.
               </p>
               <p>
-                So that&rsquo;s what we make. Tracksuits and hoodies for the days you&rsquo;re building something.
-                Heavyweight, so they last. Cut straight, so they stand clean. Made to be lived in while you work on
-                what&rsquo;s next.
+                That&rsquo;s why we&rsquo;re starting with just two pieces, the set and the hoodie, and doing them
+                right. Heavyweight cotton that holds its shape. A clean straight-leg cut, no cuffs. Every logo
+                embroidered, never printed.
               </p>
               <p className="story-close">
-                LOYTH is for the first of something. The first step. The first drop. The first time you back yourself.
+                The first drop will be small. If you&rsquo;re building something of your own, it&rsquo;s made for you.
               </p>
             </div>
-            <p className="signature">Aloysius Junior Thomas, Founder</p>
           </div>
         </section>
 
