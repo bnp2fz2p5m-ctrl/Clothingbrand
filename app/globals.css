@@ -1,0 +1,117 @@
+:root {
+  --stone: #e9e6df;
+  --paper: #f4f2ed;
+  --ink: #1b1b1b;
+  --ink-soft: #48443d;
+  --cobalt: #3b4cca;
+  --night: #121212;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--stone);
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, sans-serif; margin: 0; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+.eyebrow {
+  margin: 0; font-size: 12px; font-weight: 600;
+  letter-spacing: 0.3em; text-transform: uppercase;
+}
+.eyebrow.accent { color: var(--cobalt); }
+.eyebrow.muted { color: #b5b2ab; }
+
+/* Top bar */
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 24px; max-width: 1120px; margin: 0 auto;
+}
+
+/* Hero */
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; gap: 28px; padding: 48px 24px 80px;
+}
+.hero h1 { width: min(720px, 86vw); }
+.wordmark { width: 100%; }
+.lede {
+  margin: 0; max-width: 560px; font-size: clamp(17px, 2.2vw, 20px);
+  line-height: 1.55; color: var(--ink-soft);
+}
+.fine { margin: -12px 0 0; font-size: 13px; color: #6a655c; }
+
+/* Sign-up form */
+.signup {
+  display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+  width: 100%; max-width: 480px;
+}
+.signup input {
+  flex: 1 1 240px; min-height: 52px; padding: 0 18px;
+  font: inherit; font-size: 16px; border-radius: 999px;
+  border: 1.5px solid var(--ink); background: transparent; color: inherit;
+}
+.signup button {
+  flex: 0 0 auto; min-height: 52px; padding: 0 26px;
+  font: inherit; font-size: 15px; font-weight: 600; border-radius: 999px;
+  border: none; background: var(--ink); color: var(--paper); cursor: pointer;
+}
+.signup button:hover { background: var(--cobalt); }
+.signup button:disabled { opacity: 0.7; cursor: wait; }
+.signup input:focus-visible, .signup button:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px;
+}
+.signup.dark input { border-color: var(--paper); }
+.signup.dark input::placeholder { color: #aaa69e; }
+.signup.dark button { background: var(--paper); color: var(--ink); }
+.signup.dark button:hover { background: var(--cobalt); color: var(--paper); }
+.signup-error { flex-basis: 100%; margin: 4px 0 0; font-size: 14px; }
+.signup-msg { margin: 0; font-size: 17px; font-weight: 500; }
+
+/* Range */
+.range { background: var(--night); color: var(--paper); padding: 96px 0; }
+.range h2 { font-size: clamp(34px, 5vw, 52px); margin: 14px 0 48px; letter-spacing: -0.02em; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.card { background: #1d1d1d; border-radius: 8px; padding: 32px; }
+.card .art {
+  display: flex; align-items: flex-end; justify-content: center; gap: 10px;
+  min-height: 260px; margin-bottom: 24px;
+}
+.card .art svg { max-width: 60%; height: auto; }
+.card h3 { font-size: 24px; margin-bottom: 8px; }
+.card p { margin: 0; color: #c9c6bf; line-height: 1.55; }
+
+/* Quality */
+.quality { padding: 88px 24px; }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px; }
+.points h3 { font-size: 20px; margin-bottom: 10px; }
+.points h3::before {
+  content: ""; display: block; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--cobalt); margin-bottom: 16px;
+}
+.points p { margin: 0; color: var(--ink-soft); line-height: 1.55; }
+
+/* CTA */
+.cta {
+  background: var(--ink); color: var(--paper); text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+  padding: 96px 24px;
+}
+.cta h2 { font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.02em; }
+.cta p { margin: 0 0 8px; color: #c9c6bf; }
+
+/* Footer */
+.footer {
+  display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
+  max-width: 1120px; margin: 0 auto; padding: 28px 24px; font-size: 13px; color: #6a655c;
+}
