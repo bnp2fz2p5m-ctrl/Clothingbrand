@@ -8,7 +8,7 @@ const { chromium } = require("playwright");
 
 const OUT = __dirname;
 const DATE = "December 2026";
-const VERSION = "v2 (tops size guide updated)";
+const VERSION = "v3 (tops + bottoms size guide)";
 
 const INK = "#1B1B1B";
 const COBALT = "#3B4CCA";
@@ -144,17 +144,17 @@ const hoodPOM = [
 ];
 
 const pantsPOM = [
-  ["A", "Waist, relaxed (flat)", [36, 39, 42, 45], 1],
-  ["B", "Waist, fully stretched (flat)", [50, 53, 56, 59], 1],
+  ["A", "Waist, relaxed (flat)", [35, 37, 39, 41], 1],
+  ["B", "Waist, fully stretched (flat)", [49, 51, 53, 55], 1],
   ["C", "Waistband height", [4.5, 4.5, 4.5, 4.5], 0.3],
-  ["D", "Hip, 18 cm below top of waistband (flat)", [52, 55, 58, 61], 1],
-  ["E", "Front rise, incl. waistband", [31, 32, 33, 34], 0.5],
-  ["F", "Back rise, incl. waistband", [40, 41, 42, 43], 0.5],
-  ["G", "Thigh, 2.5 cm below crotch (flat)", [32, 33.5, 35, 36.5], 0.5],
-  ["H", "Knee, 35 cm below crotch (flat)", [25, 26, 27, 28], 0.5],
-  ["I", "Leg opening (flat)", [24.5, 25.5, 26.5, 27.5], 0.5],
-  ["J", "Inseam, crotch to hem", [76, 78, 80, 82], 1],
-  ["K", "Outseam, top of waistband to hem", [104, 107, 110, 113], 1],
+  ["D", "Hip, 18 cm below top of waistband (flat)", [51, 53.5, 56, 58.5], 1],
+  ["E", "Front rise, incl. waistband", [30, 30, 30.5, 30.5], 0.5],
+  ["F", "Back rise, incl. waistband", [39, 40, 41, 42], 0.5],
+  ["G", "Thigh, 2.5 cm below crotch (flat)", [31.5, 32.5, 33.5, 34.5], 0.5],
+  ["H", "Knee, 35 cm below crotch (flat)", [25, 25.5, 26, 26.5], 0.5],
+  ["I", "Leg opening (flat)", [24.5, 25, 25.5, 26], 0.5],
+  ["J", "Inseam, crotch to hem", [77, 78, 79, 80], 1],
+  ["K", "Outseam, top of waistband to hem", [107, 108, 109, 110], 1],
   ["L", "Hem height (turned, twin needle)", [3, 3, 3, 3], 0.2],
 ];
 
@@ -174,6 +174,7 @@ const header = (title, styleNo, page) => `
   </header>`;
 
 const TOPS_NOTE = "<b>Chest (B) and body length (A) are fixed</b> from the LOYTH size guide (half chest 63/65/67/69 cm, length 66/68/70/72 cm) and must be kept. Other measurements are a starting point to suit that body; manufacturer to adjust and confirm on the fit sample.";
+const PANTS_NOTE = "<b>Waist (A), outseam (K) and inseam (J) are fixed</b> from the LOYTH size guide (half waist 35/37/39/41 cm, length 107/108/109/110 cm, inside leg 77/78/79/80 cm) and must be kept. Other measurements are a starting point for a relaxed straight leg; manufacturer to adjust and confirm on the fit sample.";
 const pomTable = (rows, extra = "") => `
   <table class="pom">
     <thead><tr><th>POM</th><th class="l">Description (cm)</th>${sizes.map((s) => `<th>${s}</th>`).join("")}<th>Tol ±</th></tr></thead>
@@ -297,7 +298,7 @@ pages.push(`
 <section class="page">
   ${header("LY-002 Straight-leg bottoms · Measurements & colours", "LY-002", 5)}
   <div class="two">
-    <div>${pomTable(pantsPOM)}</div>
+    <div>${pomTable(pantsPOM, PANTS_NOTE)}</div>
     <div class="side">
       <h4>Colourways</h4>${colourRow()}
       <div class="box"><h4>Embroidery</h4><p>LT mark, 4 cm wide, flat satin stitch. Same thread colours as the crewneck so the set matches.</p></div>
