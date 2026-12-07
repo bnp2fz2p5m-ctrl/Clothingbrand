@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOYTH Launch Plan</title>
+<meta name="claude:search" content="A 30-day social media content plan and customer profile for a new London clothing brand that makes heavyweight tracksuit sets and hoodies. Each day has a video or post idea with its opening hook, what to film, a caption and a call to action, and can be ticked off. Includes a sign-up goal tracker and a profile of the ideal customer. Like a content calendar or pre-launch marketing planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a coach's notebook: direct, encouraging, practical.
+   IDEA: a creator's wall planner: 30 cards pinned in rows, ticked off one by one.
+   PICTURE: the plan itself, with a progress bar and sign-up meter at the top.
+   COLOUR and TYPE: LOYTH stone, ink, cobalt; Space Grotesk titles, Inter text.
+   LAYOUT: header, tabs, tracker band, then the card grid; one column on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#F4F2ED,#111);--ink:light-dark(#1B1B1B,#F1EEE8);--soft:light-dark(#5B564D,#B3AEA5);--card:light-dark(#fff,#1B1B1B);--line:light-dark(#DDD8CE,#2D2D2D);--band:light-dark(#1B1B1B,#1F2440);--cobalt:#3B4CCA;--acc:light-dark(#3B4CCA,#9AA6FF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;margin:0;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(28px,4.4vw,46px)}h2{font-size:clamp(22px,2.6vw,28px)}h3{font-size:18px}
+.w{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:22px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;color:var(--soft);font-weight:600;font-size:14px}
+.brand svg{width:30px;height:30px}
+header p{margin:10px 0 0;color:var(--soft);max-width:62ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.tab{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.tab[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{background:var(--band);color:#F4F2ED;margin-top:18px}
+.band .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:24px;padding-bottom:24px}
+.stat b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,4vw,44px);line-height:1;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:#C8C4BC}
+.meter{height:10px;border-radius:99px;background:rgba(255,255,255,.15);margin-top:12px;overflow:hidden}
+.meter i{display:block;height:100%;background:#7C8BFF;border-radius:99px;width:0}
+@media(prefers-reduced-motion:no-preference){.meter i{transition:width .5s}}
+.band label{font-size:14px;color:#C8C4BC;display:block}
+.band input{font:inherit;font-size:16px;width:100%;min-height:44px;margin-top:6px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff}
+.inrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.filters{display:flex;gap:6px;overflow-x:auto;padding:18px 0 4px;scrollbar-width:none}
+.chip{flex:none;font:inherit;font-size:14px;font-weight:600;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.pd{width:9px;height:9px;border-radius:50%;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding:12px 0 40px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.day.done{opacity:.6}.day.today{border:2px solid var(--acc)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--soft);font-weight:600}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:light-dark(#F1EEE7,#262626);color:var(--ink);white-space:nowrap}
+.hook{margin:0;font-family:"Space Grotesk",sans-serif;font-weight:500;font-size:16px;color:var(--acc)}
+details{font-size:14px;color:var(--soft)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--ink)}
+details p{margin:0 0 8px}details b{color:var(--ink)}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:600;cursor:pointer;margin-top:auto;border-top:1px solid var(--line);padding-top:6px}
+.chk input{width:22px;height:22px;accent-color:var(--cobalt)}
+.tips{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:40px}
+.tips ol{margin:10px 0 0;padding-left:20px}.tips li{margin-bottom:6px}
+.prof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;padding-top:22px;padding-bottom:40px}
+.hero{background:var(--band);color:#F4F2ED;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;align-self:start}
+.hero svg{width:100%;max-width:300px;height:auto;align-self:center}
+.hero p{margin:0;color:#D6D2CA}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.pc ul{margin:8px 0 0;padding-left:18px;font-size:15px}.pc li{margin-bottom:4px}
+.pc.wide{grid-column:1/-1}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;font-size:15px}
+.say div{border-radius:10px;padding:10px 12px;background:light-dark(#EEF0FB,#1F2440)}
+.say div+div{background:light-dark(#F6ECEA,#2E1E1C)}
+.note{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.band .w{grid-template-columns:minmax(0,1fr)}.prof{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}.say{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="w">
+  <div class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="square"/><circle cx="24" cy="80" r="7" fill="#3B4CCA"/></svg>LOYTH launch plan</div>
+  <h1>30 days to your first 100 sign-ups</h1>
+  <p>One post a day, built around the person most likely to buy LOYTH. Every idea can be filmed on a phone before you have stock. Tick each day off as you post it.</p>
+  <nav class="tabs" aria-label="Sections">
+    <a class="tab" href="#plan" id="tPlan">30-day plan</a>
+    <a class="tab" href="#customer" id="tCust">Your customer</a>
+  </nav>
+</header>
+
+<div id="planView">
+  <section class="band" aria-label="Progress">
+    <div class="w">
+      <div class="stat"><b id="doneN">0 / 30</b><span>days posted</span><div class="meter"><i id="doneBar"></i></div></div>
+      <div class="stat"><b id="signN">0</b><span id="signLbl">email sign-ups of 100</span><div class="meter"><i id="signBar"></i></div></div>
+      <div class="inrow">
+        <label>Sign-ups so far<input type="number" id="signups" min="0" inputmode="numeric" value="0"></label>
+        <label>Goal<input type="number" id="goal" min="1" inputmode="numeric" value="100"></label>
+        <label style="grid-column:1/-1">Day 1 date<input type="date" id="start"></label>
+      </div>
+    </div>
+  </section>
+  <div class="w">
+    <div class="filters" role="group" aria-label="Filter" id="filters"></div>
+    <div class="grid" id="grid"></div>
+    <section class="tips">
+      <h2>Rules that make every post work</h2>
+      <ol>
+        <li><b>Hook in the first 2 seconds.</b> Put the hook on screen as text and say it out loud. Most people decide to scroll within a couple of seconds.</li>
+        <li><b>Film vertical (9:16), 15–45 seconds,</b> with captions on. Many people watch with the sound off.</li>
+        <li><b>Post the same video everywhere:</b> TikTok, Instagram Reels, YouTube Shorts and a Facebook Reel.</li>
+        <li><b>Every post points to the sign-up.</b> Website link in bio, and "link in bio to get early access" in the caption.</li>
+        <li><b>Reply to every comment in the first hour.</b> Reply to good questions with a video.</li>
+        <li><b>Be yourself on camera.</b> People follow people. Showing your face builds trust faster than product shots.</li>
+        <li><b>Every Sunday,</b> write down your followers and sign-ups. Make more of what worked.</li>
+      </ol>
+    </section>
+  </div>
+</div>
+
+<div id="custView" hidden>
+  <div class="w prof">
+    <section class="hero">
+      <svg viewBox="0 0 300 220" aria-hidden="true">
+        <rect x="0" y="170" width="300" height="50" fill="#2A2F55"/>
+        <g fill="#3A407A"><rect x="10" y="70" width="40" height="100"/><rect x="58" y="40" width="30" height="130"/><rect x="230" y="60" width="50" height="110"/><rect x="200" y="96" width="26" height="74"/></g>
+        <circle cx="150" cy="58" r="20" fill="#C9A98A"/>
+        <path d="M112 100 Q150 80 188 100 L196 170 L104 170 Z" fill="#E9E6DF"/>
+        <path d="M134 82 Q150 70 166 82 L160 96 Q150 92 140 96 Z" fill="#E9E6DF"/>
+        <path d="M144 120 H156 M150 120 V132 H156" stroke="#1B1B1B" stroke-width="2.5" fill="none"/>
+        <rect x="112" y="170" width="34" height="46" fill="#E9E6DF"/><rect x="154" y="170" width="34" height="46" fill="#E9E6DF"/>
+        <circle cx="146" cy="130" r="1.8" fill="#3B4CCA"/>
+      </svg>
+      <h2>The Builder</h2>
+      <p>A Londoner aged roughly 20 to 34 who is building something: a career, a side business, a creative project, a fitter self. They'd rather own one great tracksuit than five cheap ones.</p>
+      <p class="note" style="color:#B9B5AD">A starting profile written from what you've told me. Check it against the questions at the bottom and change anything that's wrong.</p>
+    </section>
+    <div class="cards">
+      <section class="pc"><h3>Who they are</h3><ul><li>Lives in or around London</li><li>Working, studying or both, often with a side project</li><li>Any gender: the fit is relaxed unisex</li><li>Dresses comfortably but cares how they look</li></ul></section>
+      <section class="pc"><h3>Where they wear it</h3><ul><li>Commuting, studio, café, working from home</li><li>Travel days and weekends</li><li>Gym to errands, without changing</li><li>Anywhere they want to look put-together without trying hard</li></ul></section>
+      <section class="pc"><h3>What they want</h3><ul><li>Heavy fabric that feels expensive and keeps its shape</li><li>A clean fit: straight or flared leg, no tight ankle cuffs</li><li>A small, quality logo rather than a loud one</li><li>Something that feels like it means something</li></ul></section>
+      <section class="pc"><h3>What annoys them</h3><ul><li>Thin tracksuits that bobble and sag after a few washes</li><li>Prints that crack</li><li>Sizing that's different every time</li><li>Paying a lot for a big brand name on average fabric</li></ul></section>
+      <section class="pc"><h3>Where to find them</h3><ul><li>TikTok and Instagram Reels, every day</li><li>Outfit, "fit check" and London style content</li><li>Pinterest for outfit ideas</li><li>YouTube for reviews and try-ons</li></ul></section>
+      <section class="pc"><h3>What makes them buy</h3><ul><li>Close-ups of the fabric and stitching</li><li>Seeing it on real people of different heights</li><li>A clear size guide</li><li>Limited drops and early access</li><li>A founder they can see and believe in</li></ul></section>
+      <section class="pc wide"><h3>How LOYTH talks to them</h3>
+        <div class="say"><div><b>Say</b><br>"Made properly." "Heavyweight." "Built to last." "For the days you're building something." "Wear it like a beginning."</div><div><b>Avoid</b><br>"Hype", "luxury" without proof, fake urgency, discount-shouting, and slang that doesn't sound like you.</div></div>
+      </section>
+      <section class="pc wide"><h3>Check it's right: answer these</h3><ul><li>Picture one real person you'd love to see wearing LOYTH. How old are they, and what do they do all day?</li><li>Which 3 clothing brands or creators do they follow?</li><li>What would they happily pay for a full set: under £80, £80–£120, or more?</li></ul><p class="note">Send me your answers and I'll sharpen this profile and the 30-day plan to match.</p></section>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const P={build:['Building LOYTH','#3B4CCA'],product:['The product','#8A6A4F'],story:['The story','#B0476A'],london:['London','#2F8A6B'],ask:['Ask them','#C98A1C'],recap:['Recap + sign-up','#6B6B6B']};
+const D=[
+[1,'build','TikTok + Reel','Day 1 of starting a clothing brand','"I\'m starting a clothing brand from nothing in London. This is day 1."','Talk to camera somewhere in London. Say what you\'re making (heavyweight tracksuits and hoodies) and that you\'ll share every step.','Day 1. No investors, no shortcuts, just one question: how do you make a tracksuit properly? Follow along.','Follow to see every step'],
+[2,'product','TikTok + Reel','The problem with most tracksuits','"Why does every tracksuit I buy look like this after a month?"','Show an old tracksuit: bobbling, sagging knees, tight cuffed ankles, a cracked print. Point at each one.','Thin fabric, cracked prints, cuffs that pull at the ankle. I\'m fixing all of it.','Comment your worst tracksuit fail'],
+[3,'story','Instagram carousel','Wear it like a beginning','"We don\'t have a long history. We have a beginning."','Make 5 slides from your brand story: one sentence per slide on a stone background, logo on the last.','The story behind LOYTH. Wear it like a beginning.','Link in bio for early access'],
+[4,'build','TikTok + Reel','Why the name LOYTH','"LOYTH isn\'t a word. That\'s the point."','Write LOYTH on paper or show the logo. Explain it\'s a new word for a new start, and nobody owned it before.','A new word for a new beginning.','Follow for the logo reveal'],
+[5,'ask','Story poll','Straight leg or flare?','"Help me decide: straight or flare?"','Post two images from the Design Studio (straight leg vs flare) with a poll sticker.','Your vote decides what I make.','Vote in the poll'],
+[6,'build','TikTok + Reel','Logo reveal','"I designed my logo. Here are the versions I threw away."','Screen-record the name and logo canvas, scrolling through the options, ending on the LT mark.','From 12 names to one. This is LOYTH.','Which version would you have picked?'],
+[7,'recap','Story + post','Week 1 recap','"One week in. Here\'s what happened."','3–4 story slides: what you did, poll results, a thank you. Add a link sticker to your website.','Week 1 done. The first people on the list get early access.','Link sticker to sign up'],
+[8,'product','TikTok + Reel','What GSM means','"Most tracksuits are around 300 GSM. Mine will be 450+. Here\'s why it matters."','Hold a thin hoodie up to a light so it shows through, then explain fabric weight. Use your tech pack page as a visual.','Heavier fabric holds its shape, drapes better and lasts longer.','Follow to feel the difference when samples land'],
+[9,'build','TikTok + Reel','Designing on my phone','"Designing my first hoodie on my phone."','Screen-record the Design Studio: switching colours, moving the logo, changing the size. Add a trending sound.','Black, grey marl or brown? Still deciding.','Tell me your colour'],
+[10,'ask','Story poll','Pick the colour','"Black, grey marl or brown?"','Three images from the Design Studio with a quiz or slider sticker.','Most votes gets made first.','Vote'],
+[11,'london','TikTok + Reel','Made for these streets','"This is the city LOYTH is made for."','B-roll of your favourite London spots: station, market, street, skyline. Text on screen, no talking needed.','London keeps reinventing itself. So can you.','Follow for more'],
+[12,'build','TikTok + Reel','This is a tech pack','"This is what you actually send a clothing factory."','Flip through the tech pack on your phone: drawings, measurements, labels. Explain one page in simple words.','11 pages to make one tracksuit properly.','Ask me anything about it'],
+[13,'build','TikTok + Reel','Things nobody tells you','"3 things nobody tells you about starting a clothing brand."','Talk to camera: minimum orders, sample costs, how long it all takes. Keep it honest.','Learning as I go so you don\'t have to.','Save this if you\'re thinking of starting one'],
+[14,'recap','Story + post','Week 2 recap + goal','"Two weeks. Here\'s how many of you are on the list."','Share your sign-up number and your goal of 100. Thank people by name if they commented.','Help me reach 100 before the first samples arrive.','Link sticker to sign up'],
+[15,'ask','Reply video','Answer a comment','"Someone asked..." (show the comment)','Pick the best question from your comments and reply with a video.','You asked, I answered.','Ask your question below'],
+[16,'product','TikTok + Reel','Embroidered, not printed','"Why my logo will never crack."','Show a cracked printed logo from an old top, then close-ups of embroidery (yours from the Design Studio, or any embroidered piece).','Stitched, not printed. It lasts as long as the hoodie does.','Follow for the first sample'],
+[17,'product','TikTok + Reel','Why no ankle cuffs','"Cuffed joggers vs a straight leg."','Show how cuffed joggers bunch and pull at the ankle. Show the straight-leg drawing from the tech pack beside it.','A clean line from hip to shoe. Works dressed up or down.','Straight or flare: which are you?'],
+[18,'build','TikTok + Reel','Building after hours','"Building a brand around everything else."','Only if it fits your life: a quick day-in-the-life showing your day, then working on LOYTH at night.','If you\'re building something of your own, this is for you.','Follow along'],
+[19,'story','Instagram carousel','The LOYTH promise','"3 things every LOYTH piece will have."','Carousel: heavyweight cotton, straight-leg cut, embroidered logo. One slide each, logo on the last.','No shortcuts. That\'s the promise.','Link in bio for early access'],
+[20,'ask','Story quiz','Price research','"What would you pay for a premium heavyweight set?"','Story with a quiz sticker: under £80 / £80–£120 / £120+. Write the results down: this helps set your price.','Be honest. It helps me get it right.','Vote'],
+[21,'recap','Story + post','Week 3 recap','"Week 3: here\'s what you chose."','Share poll results (leg style, colour, price) and your sign-up number.','You\'re helping build this. The list gets first access.','Link sticker to sign up'],
+[22,'build','TikTok + Reel','Waiting on samples','"Waiting for my first samples feels like this."','If samples have arrived: unbox them on camera. If not: show the waiting, the messages with the factory, the nerves.','The first LOYTH pieces are on the way.','Follow so you don\'t miss the unboxing'],
+[23,'london','Pinterest + Reel','The colour story','"Where the LOYTH colours come from."','A moodboard of London textures that match your colours: brick, stone, wet pavement, coffee. Pin each image to Pinterest too.','Brown like London brick. Grey like the sky. Black like the night bus.','Save for later'],
+[24,'story','Story question','What will be your first?','"What\'s the first thing you\'d do in a brand-new tracksuit?"','Question sticker on a stone background. Share the best answers over the next few days.','Wear it like a beginning.','Answer the question'],
+[25,'product','TikTok + Reel','Colour switch','"Same set, three colours. Which one?"','Screen-record the Design Studio switching between colours on the beat of a trending sound.','Black, grey marl or brown.','Comment your pick'],
+[26,'build','TikTok + Reel','What it costs','"What it actually costs to start a clothing brand."','Share only the numbers you\'re comfortable sharing: samples, website, logo. Honest content builds trust.','Real numbers from a real start.','Save this'],
+[27,'london','Pinterest','Pin day','"5 pins in 10 minutes."','Post 5 pins: logo, Design Studio mock-ups, moodboard images, the story card. Link each to your website.','Pinterest keeps sending visitors for months.','Link each pin to the sign-up page'],
+[28,'ask','Stitch / duet','Your tracksuit fails','"Show me the worst tracksuit you own."','Stitch or duet another creator\'s outfit or tracksuit video with your reaction, or ask followers to send their fails.','This is why LOYTH exists.','Send me yours'],
+[29,'story','Story countdown','Something is coming','"Something is coming."','Story with a countdown sticker set to your sample reveal or launch date. People can tap to get a reminder.','The first drop will be small. The list hears first.','Tap the countdown'],
+[30,'recap','TikTok + Reel','30 days of LOYTH','"30 days ago I had a name. Here\'s where we are now."','Quick cuts of the month: name, logo, tech pack, polls, samples if you have them. End with your sign-up number and a thank you.','30 days in. This is just the beginning.','Link in bio: join the list']
+];
+const KEY='loyth-plan-v1';
+let s={done:[],signups:0,goal:100,start:'',f:'all'};
+try{Object.assign(s,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+const local=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+if(!s.start)s.start=local(new Date());
+const dateOf=n=>{const[y,m,d]=s.start.split('-').map(Number);return new Date(y,m-1,d+n-1)};
+const FILTERS=[['all','All 30'],['w1','Week 1'],['w2','Week 2'],['w3','Week 3'],['w4','Days 22–30'],...Object.entries(P).map(([k,v])=>[k,v[0]]),['todo','Not done']];
+function shown(r){const f=s.f,n=r[0];if(f==='all')return true;if(f==='todo')return!s.done.includes(n);
+ if(f[0]==='w'&&f.length===2){const w=+f[1];return w<4?n>(w-1)*7&&n<=w*7:n>21}return r[1]===f}
+function render(){
+ const today=local(new Date());
+ $('filters').innerHTML=FILTERS.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${s.f===k}">${P[k]?`<span class="pd" style="background:${P[k][1]}"></span>`:''}${l}</button>`).join('');
+ $('grid').innerHTML=D.filter(shown).map(r=>{const[n,p,fmt,title,hook,film,cap,cta]=r,dt=dateOf(n),isT=local(dt)===today,dn=s.done.includes(n);
+  return`<article class="day${dn?' done':''}${isT?' today':''}"><div class="dh"><span>Day ${n} · ${dt.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}${isT?' · today':''}</span><span class="pill"><span class="pd" style="background:${P[p][1]}"></span>${P[p][0]}</span></div>
+  <h3>${title}</h3><p class="hook">${hook}</p>
+  <details><summary>${fmt}: how to make it</summary><p><b>Film:</b> ${film}</p><p><b>Caption:</b> ${cap}</p><p><b>Call to action:</b> ${cta}</p></details>
+  <label class="chk"><input type="checkbox" data-d="${n}" ${dn?'checked':''}> Posted</label></article>`}).join('')||'<p class="note">Nothing here. Try another filter.</p>';
+ const dn=s.done.length;$('doneN').textContent=`${dn} / 30`;$('doneBar').style.width=dn/30*100+'%';
+ const g=Math.max(1,+s.goal||100),su=Math.max(0,+s.signups||0);$('signN').textContent=su;$('signLbl').textContent=`email sign-ups of ${g}`;$('signBar').style.width=Math.min(100,su/g*100)+'%';
+ $('signups').value=su;$('goal').value=g;$('start').value=s.start;save()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){s.f=b.dataset.f;render()}});
+document.addEventListener('change',e=>{const c=e.target.closest('[data-d]');if(c){const n=+c.dataset.d;s.done=c.checked?[...new Set([...s.done,n])]:s.done.filter(x=>x!==n);render()}});
+$('signups').oninput=e=>{s.signups=+e.target.value;render()};
+$('goal').oninput=e=>{s.goal=+e.target.value;render()};
+$('start').onchange=e=>{if(e.target.value){s.start=e.target.value;render()}};
+function route(){const c=location.hash==='#customer';$('planView').hidden=c;$('custView').hidden=!c;$('tPlan').setAttribute('aria-current',c?'false':'page');$('tCust').setAttribute('aria-current',c?'page':'false')}
+addEventListener('hashchange',route);route();render();
+}
+</script>
+</body>
+</html>
