@@ -1,0 +1,438 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>LOYTH Tech Pack · Drop 01</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4 landscape; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; color: #1B1B1B; font-size: 10.5px; line-height: 1.45; }
+.page { width: 297mm; height: 210mm; padding: 11mm 12mm; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; gap: 10px; }
+h1 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 40px; margin: 6px 0 0; letter-spacing: -0.02em; }
+h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; }
+p { margin: 0 0 6px; }
+.eyebrow { margin: 18px 0 0; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #3B4CCA; font-size: 11px; }
+.lede { font-size: 13px; color: #48443D; max-width: 560px; margin-top: 8px; }
+.hd { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1B1B1B; padding-bottom: 7px; }
+.hd-l { display: flex; align-items: center; gap: 14px; }
+.wm { height: 16px; }
+.wm.sm { height: 13px; }
+.hd-t { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 15px; font-weight: 700; }
+.hd-r { display: flex; gap: 16px; font-size: 9.5px; font-weight: 600; }
+.hd-r span { display: block; font-weight: 500; color: #6A655C; text-transform: uppercase; letter-spacing: 0.08em; font-size: 8px; }
+.two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; flex: 1; min-height: 0; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.flats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: end; align-self: center; }
+.flats.pants { padding: 0 36px; }
+figure { margin: 0; text-align: center; }
+figcaption { margin-top: 4px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; font-size: 9px; color: #6A655C; }
+.side { display: flex; flex-direction: column; gap: 10px; }
+.det { margin: 0; padding-left: 18px; }
+.det li { margin-bottom: 4px; }
+.det li::marker { color: #3B4CCA; font-weight: 700; }
+.box { border: 1px solid #CFCAC0; border-radius: 4px; padding: 9px 11px; background: #FAF9F6; }
+.box p:last-child { margin: 0; }
+.note { font-size: 9.5px; color: #48443D; }
+.pom { width: 100%; border-collapse: collapse; font-size: 10px; }
+.pom th { background: #1B1B1B; color: #fff; font-weight: 600; padding: 5px 6px; text-align: center; }
+.pom td { border-bottom: 1px solid #DDD8CE; padding: 4.5px 6px; text-align: center; }
+.pom .l { text-align: left; }
+.pom td.c { font-weight: 700; color: #3B4CCA; }
+.pom td.base { background: #EEF0FB; font-weight: 600; }
+.pom + .note { margin-top: 8px; }
+.q td { height: 26px; }
+.cw { display: flex; flex-direction: column; gap: 6px; }
+.sw { display: flex; gap: 10px; align-items: center; }
+.sw span { color: #6A655C; font-size: 9.5px; }
+.chip { width: 34px; height: 34px; border-radius: 4px; border: 1px solid #bbb; flex: 0 0 auto; }
+.cover { background: #E9E6DF; justify-content: space-between; }
+.cv-wm { height: 34px; }
+.cv-grid { display: grid; grid-template-columns: 1fr 0.8fr 1fr 1.1fr; gap: 16px; align-items: end; }
+.cv-card { background: #fff; border-radius: 6px; padding: 12px; text-align: center; font-size: 11px; }
+.cv-art { height: 300px; display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
+.cv-art svg { height: 100%; width: auto; }
+.cv-info { display: flex; flex-direction: column; gap: 7px; font-size: 11px; font-weight: 600; }
+.cv-info span { display: block; font-weight: 500; font-size: 8.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #6A655C; }
+.lab p { margin-top: 8px; }
+.label-art { height: 86px; border-radius: 3px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+.label-art.main { background: #111; color: #E9E6DF; font-size: 7px; letter-spacing: 0.4em; }
+.label-art.care { background: #fff; border: 1px dashed #999; flex-direction: row; gap: 14px; font-size: 8.5px; line-height: 1.4; }
+.label-art.care b { font-size: 22px; font-family: 'Space Grotesk', Arial, sans-serif; }
+.label-art.num { background: #fff; border: 1px dashed #999; align-items: flex-start; padding: 0 18px; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 13px; font-weight: 700; }
+</style></head><body>
+<section class="page cover">
+  <div class="cv-top">
+    <div class="cv-wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div>
+    <p class="eyebrow">Tech pack · Drop 01</p>
+    <h1>Tracksuit set &amp; hoodie</h1>
+    <p class="lede">Three garments in one heavyweight cotton, cut to a relaxed unisex fit. The crewneck and straight-leg bottoms are sold together as a matching set.</p>
+  </div>
+  <div class="cv-grid">
+    <div class="cv-card"><div class="cv-art"><svg viewBox="0 -10 300 340" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 L62 48 L22 250 L18 280 L54 284 L58 254 L80 128 L80 318 L220 318 L220 128 L242 254 L246 284 L282 280 L278 250 L238 48 L188 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M64 50 Q78 88 80 128"/><path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M236 50 Q222 88 220 128"/>
+  <line x1="80" y1="292" x2="220" y2="292" fill="none" stroke="#1B1B1B" stroke-width="1"/>
+  <line x1="89" y1="294" x2="89" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="101" y1="294" x2="101" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="113" y1="294" x2="113" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="125" y1="294" x2="125" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="137" y1="294" x2="137" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="149" y1="294" x2="149" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="161" y1="294" x2="161" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="173" y1="294" x2="173" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="185" y1="294" x2="185" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="197" y1="294" x2="197" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="209" y1="294" x2="209" y2="316" stroke="#1B1B1B" stroke-width="0.4"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M22 250 L58 254"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M278 250 L242 254"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 Q150 40 188 30 Q150 70 112 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M118 33 Q150 62 182 33"/>
+  <g transform="translate(171 89) scale(0.14)"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="#1B1B1B" stroke-width="11"/><circle cx="24" cy="80" r="8" fill="#3B4CCA"/></g>
+  <g><circle cx="150" cy="74" r="7" fill="#3B4CCA"/><text x="150" y="77.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">1</text></g><g><circle cx="196" cy="96" r="7" fill="#3B4CCA"/><text x="196" y="99.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">2</text></g><g><circle cx="70" cy="100" r="7" fill="#3B4CCA"/><text x="70" y="103.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">3</text></g><g><circle cx="150" cy="306" r="7" fill="#3B4CCA"/><text x="150" y="309.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">4</text></g><g><circle cx="36" cy="268" r="7" fill="#3B4CCA"/><text x="36" y="271.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">5</text></g>
+</svg></div><b>LY-001</b> Crewneck</div>
+    <div class="cv-card"><div class="cv-art"><svg viewBox="0 0 240 400" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M40 14 L200 14 L204 120 L200 392 L128 392 L120 156 L112 392 L40 392 L36 120 Z"/>
+  <rect x="40" y="14" width="160" height="26" fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="40" y1="380" x2="112" y2="380" fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5"/><line x1="128" y1="380" x2="200" y2="380" fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5"/>
+  <circle cx="112" cy="27" r="2.2" fill="#fff" stroke="#1B1B1B"/><circle cx="128" cy="27" r="2.2" fill="#fff" stroke="#1B1B1B"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="2.2" d="M112 27 Q108 50 106 78 M128 27 Q132 50 134 80"/>
+  <rect x="104" y="78" width="4" height="8" fill="#1B1B1B"/><rect x="132" y="80" width="4" height="8" fill="#1B1B1B"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M42 42 L54 104"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M198 42 L186 104"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M120 40 L120 156"/>
+  <g transform="translate(156 78) scale(0.12)"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="#1B1B1B" stroke-width="11"/><circle cx="24" cy="80" r="8" fill="#3B4CCA"/></g>
+  <g><circle cx="60" cy="27" r="7" fill="#3B4CCA"/><text x="60" y="30.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">1</text></g><g><circle cx="120" cy="104" r="7" fill="#3B4CCA"/><text x="120" y="107.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">2</text></g><g><circle cx="38" cy="74" r="7" fill="#3B4CCA"/><text x="38" y="77.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">3</text></g><g><circle cx="178" cy="84" r="7" fill="#3B4CCA"/><text x="178" y="87.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">4</text></g><g><circle cx="76" cy="250" r="7" fill="#3B4CCA"/><text x="76" y="253.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">5</text></g><g><circle cx="76" cy="380" r="7" fill="#3B4CCA"/><text x="76" y="383.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">6</text></g>
+</svg></div><b>LY-002</b> Straight-leg bottoms</div>
+    <div class="cv-card"><div class="cv-art"><svg viewBox="0 -40 300 370" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 L62 48 L22 250 L18 280 L54 284 L58 254 L80 128 L80 318 L220 318 L220 128 L242 254 L246 284 L282 280 L278 250 L238 48 L188 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M64 50 Q78 88 80 128"/><path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M236 50 Q222 88 220 128"/>
+  <line x1="80" y1="292" x2="220" y2="292" fill="none" stroke="#1B1B1B" stroke-width="1"/>
+  <line x1="89" y1="294" x2="89" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="101" y1="294" x2="101" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="113" y1="294" x2="113" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="125" y1="294" x2="125" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="137" y1="294" x2="137" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="149" y1="294" x2="149" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="161" y1="294" x2="161" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="173" y1="294" x2="173" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="185" y1="294" x2="185" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="197" y1="294" x2="197" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="209" y1="294" x2="209" y2="316" stroke="#1B1B1B" stroke-width="0.4"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M22 250 L58 254"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M278 250 L242 254"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 Q94 -22 150 -30 Q206 -22 188 30 Q170 50 150 62 Q130 50 112 30 Z"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M124 36 Q118 -8 150 -14 Q182 -8 176 36 L150 62 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M128 40 L150 62 L172 40"/>
+  <circle cx="141" cy="52" r="2.2" fill="#fff" stroke="#1B1B1B"/><circle cx="159" cy="52" r="2.2" fill="#fff" stroke="#1B1B1B"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="2.4" d="M141 52 L138 112 M159 52 L162 112"/>
+  <rect x="136" y="112" width="4" height="9" fill="#1B1B1B"/><rect x="160" y="112" width="4" height="9" fill="#1B1B1B"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M100 200 L200 200 L214 282 L86 282 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M100 200 L86 282 M200 200 L214 282"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M104 204 L196 204"/>
+  <g transform="translate(142 142) scale(0.16)"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="#1B1B1B" stroke-width="11"/><circle cx="24" cy="80" r="8" fill="#3B4CCA"/></g>
+  <g><circle cx="108" cy="-6" r="7" fill="#3B4CCA"/><text x="108" y="-2.8" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">1</text></g><g><circle cx="130" cy="92" r="7" fill="#3B4CCA"/><text x="130" y="95.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">2</text></g><g><circle cx="172" cy="150" r="7" fill="#3B4CCA"/><text x="172" y="153.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">3</text></g><g><circle cx="150" cy="242" r="7" fill="#3B4CCA"/><text x="150" y="245.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">4</text></g><g><circle cx="150" cy="306" r="7" fill="#3B4CCA"/><text x="150" y="309.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">5</text></g><g><circle cx="36" cy="268" r="7" fill="#3B4CCA"/><text x="36" y="271.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">6</text></g>
+</svg></div><b>LY-003</b> Hoodie</div>
+    <div class="cv-info">
+      <div><span>Brand</span>LOYTH, London</div>
+      <div><span>Sizes</span>S, M, L, XL (sample size M)</div>
+      <div><span>Colours</span>Black, Grey marl, Brown</div>
+      <div><span>Fabric</span>100% cotton loopback, 450–480 gsm</div>
+      <div><span>Version</span>v1 (for quotation and first samples)</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Contact</span>[YOUR NAME · EMAIL · PHONE]</div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">LY-001 Crewneck · Design</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>LY-001</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>2</div>
+    </div>
+  </header>
+  <div class="two">
+    <div class="flats"><figure><svg viewBox="0 -10 300 340" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 L62 48 L22 250 L18 280 L54 284 L58 254 L80 128 L80 318 L220 318 L220 128 L242 254 L246 284 L282 280 L278 250 L238 48 L188 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M64 50 Q78 88 80 128"/><path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M236 50 Q222 88 220 128"/>
+  <line x1="80" y1="292" x2="220" y2="292" fill="none" stroke="#1B1B1B" stroke-width="1"/>
+  <line x1="89" y1="294" x2="89" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="101" y1="294" x2="101" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="113" y1="294" x2="113" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="125" y1="294" x2="125" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="137" y1="294" x2="137" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="149" y1="294" x2="149" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="161" y1="294" x2="161" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="173" y1="294" x2="173" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="185" y1="294" x2="185" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="197" y1="294" x2="197" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="209" y1="294" x2="209" y2="316" stroke="#1B1B1B" stroke-width="0.4"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M22 250 L58 254"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M278 250 L242 254"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 Q150 40 188 30 Q150 70 112 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M118 33 Q150 62 182 33"/>
+  <g transform="translate(171 89) scale(0.14)"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="#1B1B1B" stroke-width="11"/><circle cx="24" cy="80" r="8" fill="#3B4CCA"/></g>
+  <g><circle cx="150" cy="74" r="7" fill="#3B4CCA"/><text x="150" y="77.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">1</text></g><g><circle cx="196" cy="96" r="7" fill="#3B4CCA"/><text x="196" y="99.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">2</text></g><g><circle cx="70" cy="100" r="7" fill="#3B4CCA"/><text x="70" y="103.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">3</text></g><g><circle cx="150" cy="306" r="7" fill="#3B4CCA"/><text x="150" y="309.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">4</text></g><g><circle cx="36" cy="268" r="7" fill="#3B4CCA"/><text x="36" y="271.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">5</text></g>
+</svg><figcaption>Front</figcaption></figure><figure><svg viewBox="0 -10 300 340" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 L62 48 L22 250 L18 280 L54 284 L58 254 L80 128 L80 318 L220 318 L220 128 L242 254 L246 284 L282 280 L278 250 L238 48 L188 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M64 50 Q78 88 80 128"/><path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M236 50 Q222 88 220 128"/>
+  <line x1="80" y1="292" x2="220" y2="292" fill="none" stroke="#1B1B1B" stroke-width="1"/>
+  <line x1="89" y1="294" x2="89" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="101" y1="294" x2="101" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="113" y1="294" x2="113" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="125" y1="294" x2="125" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="137" y1="294" x2="137" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="149" y1="294" x2="149" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="161" y1="294" x2="161" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="173" y1="294" x2="173" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="185" y1="294" x2="185" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="197" y1="294" x2="197" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="209" y1="294" x2="209" y2="316" stroke="#1B1B1B" stroke-width="0.4"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M22 250 L58 254"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M278 250 L242 254"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 Q150 40 188 30 Q150 50 112 30 Z"/>
+  <g><circle cx="150" cy="56" r="7" fill="#3B4CCA"/><text x="150" y="59.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">6</text></g>
+</svg><figcaption>Back</figcaption></figure></div>
+    <div class="side">
+      <h4>Construction details</h4>
+      <ol class="det"><li>Crew neck in 1×1 rib, 2.5 cm finished height, twin-needle coverstitch at seam. Self-fabric back-neck tape.</li><li><b>LT mark embroidered</b> on wearer's left chest: 5.5 cm wide, centre 18 cm below HPS and 9 cm from centre front. Dot in cobalt thread.</li><li>Dropped shoulder. Seams overlocked (4-thread) and topstitched with twin-needle coverstitch.</li><li>Hem rib 7 cm, 1×1 rib, no side vents.</li><li>Cuff rib 7 cm, 1×1 rib.</li><li>Main woven label at centre back neck; size label below; care label in left side seam, 10 cm above hem.</li></ol>
+      
+  <div class="box">
+    <h4>Fabric</h4>
+    <p><b>Main:</b> 100% cotton loopback (French terry), target <b>450–480 gsm</b>, brushed or unbrushed back to be confirmed on swatch. Pre-shrunk / garment-washed; max. shrinkage 3% length and width after 5 washes.</p>
+    <p><b>Rib:</b> 1×1 rib, 95% cotton / 5% elastane, heavyweight, dyed to match body colour.</p>
+  </div>
+      <p class="note">Must match LY-002 bottoms exactly in colour: <b>cut from the same fabric lot and dyed in the same batch</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">LY-001 Crewneck · Measurements & colours</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>LY-001</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>3</div>
+    </div>
+  </header>
+  <div class="two">
+    <div>
+  <table class="pom">
+    <thead><tr><th>POM</th><th class="l">Description (cm)</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>Tol ±</th></tr></thead>
+    <tbody><tr><td class="c">A</td><td class="l">Body length, HPS to hem</td><td class="">68</td><td class="base">70</td><td class="">72</td><td class="">74</td><td>1</td></tr><tr><td class="c">B</td><td class="l">Chest width, 2 cm below armhole (flat)</td><td class="">56</td><td class="base">59</td><td class="">62</td><td class="">65</td><td>1</td></tr><tr><td class="c">C</td><td class="l">Hem width, rib relaxed (flat)</td><td class="">48</td><td class="base">51</td><td class="">54</td><td class="">57</td><td>1</td></tr><tr><td class="c">D</td><td class="l">Shoulder width, seam to seam</td><td class="">52</td><td class="base">54</td><td class="">56</td><td class="">58</td><td>1</td></tr><tr><td class="c">E</td><td class="l">Sleeve length, shoulder seam to cuff end</td><td class="">60</td><td class="base">61</td><td class="">62</td><td class="">63</td><td>1</td></tr><tr><td class="c">F</td><td class="l">Armhole, straight (flat)</td><td class="">25</td><td class="base">26</td><td class="">27</td><td class="">28</td><td>0.5</td></tr><tr><td class="c">G</td><td class="l">Bicep width, 2 cm below armhole (flat)</td><td class="">22</td><td class="base">23</td><td class="">24</td><td class="">25</td><td>0.5</td></tr><tr><td class="c">H</td><td class="l">Cuff width, relaxed (flat)</td><td class="">9</td><td class="base">9.5</td><td class="">10</td><td class="">10.5</td><td>0.5</td></tr><tr><td class="c">I</td><td class="l">Cuff height</td><td class="">7</td><td class="base">7</td><td class="">7</td><td class="">7</td><td>0.3</td></tr><tr><td class="c">J</td><td class="l">Hem rib height</td><td class="">7</td><td class="base">7</td><td class="">7</td><td class="">7</td><td>0.3</td></tr><tr><td class="c">K</td><td class="l">Neck width, seam to seam</td><td class="">19</td><td class="base">19.5</td><td class="">20</td><td class="">20.5</td><td>0.5</td></tr><tr><td class="c">L</td><td class="l">Front neck drop, HPS to seam</td><td class="">9</td><td class="base">9</td><td class="">9.5</td><td class="">9.5</td><td>0.5</td></tr><tr><td class="c">M</td><td class="l">Neck rib height</td><td class="">2.5</td><td class="base">2.5</td><td class="">2.5</td><td class="">2.5</td><td>0.2</td></tr></tbody>
+  </table>
+  <p class="note">Sample size: <b>M</b> (shaded). Measurements are a starting point for a relaxed unisex fit. Manufacturer to confirm against their own block and grading, and flag anything that doesn't suit the fabric. Final measurements are approved on the fit sample.</p></div>
+    <div class="side">
+      <h4>Colourways</h4>
+  <div class="cw"><div class="sw"><div class="chip" style="background:#1B1B1B"></div><div><b>Black</b><br><span>Embroidery: Stone (off-white) + cobalt dot</span></div></div><div class="sw"><div class="chip" style="background:repeating-linear-gradient(45deg,#9EA1A3 0 2px,#B3B6B8 2px 4px)"></div><div><b>Grey marl</b><br><span>Embroidery: Black + cobalt dot</span></div></div><div class="sw"><div class="chip" style="background:#4A3428"></div><div><b>Brown</b><br><span>Embroidery: Stone (off-white) + cobalt dot</span></div></div></div>
+      <div class="box"><h4>Embroidery</h4><p>LT mark, 5.5 cm wide, flat satin stitch, density to suit heavy fabric. Use backing that does not show through or pucker. Supplier to send an embroidery strike-off for approval.</p></div>
+      <div class="box"><h4>Measuring</h4><p>All measurements in cm, garment laid flat, after washing. HPS = high point shoulder (where shoulder seam meets neck rib).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">LY-002 Straight-leg bottoms · Design</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>LY-002</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>4</div>
+    </div>
+  </header>
+  <div class="two">
+    <div class="flats pants"><figure><svg viewBox="0 0 240 400" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M40 14 L200 14 L204 120 L200 392 L128 392 L120 156 L112 392 L40 392 L36 120 Z"/>
+  <rect x="40" y="14" width="160" height="26" fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="40" y1="380" x2="112" y2="380" fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5"/><line x1="128" y1="380" x2="200" y2="380" fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5"/>
+  <circle cx="112" cy="27" r="2.2" fill="#fff" stroke="#1B1B1B"/><circle cx="128" cy="27" r="2.2" fill="#fff" stroke="#1B1B1B"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="2.2" d="M112 27 Q108 50 106 78 M128 27 Q132 50 134 80"/>
+  <rect x="104" y="78" width="4" height="8" fill="#1B1B1B"/><rect x="132" y="80" width="4" height="8" fill="#1B1B1B"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M42 42 L54 104"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M198 42 L186 104"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M120 40 L120 156"/>
+  <g transform="translate(156 78) scale(0.12)"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="#1B1B1B" stroke-width="11"/><circle cx="24" cy="80" r="8" fill="#3B4CCA"/></g>
+  <g><circle cx="60" cy="27" r="7" fill="#3B4CCA"/><text x="60" y="30.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">1</text></g><g><circle cx="120" cy="104" r="7" fill="#3B4CCA"/><text x="120" y="107.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">2</text></g><g><circle cx="38" cy="74" r="7" fill="#3B4CCA"/><text x="38" y="77.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">3</text></g><g><circle cx="178" cy="84" r="7" fill="#3B4CCA"/><text x="178" y="87.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">4</text></g><g><circle cx="76" cy="250" r="7" fill="#3B4CCA"/><text x="76" y="253.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">5</text></g><g><circle cx="76" cy="380" r="7" fill="#3B4CCA"/><text x="76" y="383.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">6</text></g>
+</svg><figcaption>Front</figcaption></figure><figure><svg viewBox="0 0 240 400" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M40 14 L200 14 L204 120 L200 392 L128 392 L120 156 L112 392 L40 392 L36 120 Z"/>
+  <rect x="40" y="14" width="160" height="26" fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="40" y1="380" x2="112" y2="380" fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5"/><line x1="128" y1="380" x2="200" y2="380" fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M120 40 L120 156"/>
+  <rect x="140" y="62" width="42" height="46" fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M143 66 L179 66"/>
+  <g><circle cx="161" cy="124" r="7" fill="#3B4CCA"/><text x="161" y="127.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">7</text></g>
+</svg><figcaption>Back</figcaption></figure></div>
+    <div class="side">
+      <h4>Construction details</h4>
+      <ol class="det"><li>Waistband 4.5 cm, enclosed elastic (3.5 cm) with self-fabric cover. Waistband in main fabric, not rib.</li><li>Flat cotton drawcord (1 cm), colour-matched, with matt metal tips, through two metal eyelets at centre front. Drawcord stitched at centre back so it can't pull out.</li><li>Two side-seam pockets, 17 cm opening, pocket bags in self-fabric.</li><li><b>LT mark embroidered</b> on wearer's left front thigh: 4 cm wide, centre 10 cm below waistband and 8 cm from side seam.</li><li><b>True straight leg:</b> knee and leg opening nearly the same width. No taper, no cuffs, no elastic at the ankle.</li><li>Hem turned 3 cm, finished with twin-needle coverstitch.</li><li>One back patch pocket on wearer's right, 14 × 15 cm, twin-needle topstitch.</li></ol>
+      
+  <div class="box">
+    <h4>Fabric</h4>
+    <p><b>Main:</b> 100% cotton loopback (French terry), target <b>450–480 gsm</b>, brushed or unbrushed back to be confirmed on swatch. Pre-shrunk / garment-washed; max. shrinkage 3% length and width after 5 washes.</p>
+    <p><b>Rib:</b> Not used on this style.</p>
+  </div>
+      <p class="note">Must match LY-001 crewneck exactly in colour: <b>same fabric lot, same dye batch</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">LY-002 Straight-leg bottoms · Measurements & colours</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>LY-002</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>5</div>
+    </div>
+  </header>
+  <div class="two">
+    <div>
+  <table class="pom">
+    <thead><tr><th>POM</th><th class="l">Description (cm)</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>Tol ±</th></tr></thead>
+    <tbody><tr><td class="c">A</td><td class="l">Waist, relaxed (flat)</td><td class="">36</td><td class="base">39</td><td class="">42</td><td class="">45</td><td>1</td></tr><tr><td class="c">B</td><td class="l">Waist, fully stretched (flat)</td><td class="">50</td><td class="base">53</td><td class="">56</td><td class="">59</td><td>1</td></tr><tr><td class="c">C</td><td class="l">Waistband height</td><td class="">4.5</td><td class="base">4.5</td><td class="">4.5</td><td class="">4.5</td><td>0.3</td></tr><tr><td class="c">D</td><td class="l">Hip, 18 cm below top of waistband (flat)</td><td class="">52</td><td class="base">55</td><td class="">58</td><td class="">61</td><td>1</td></tr><tr><td class="c">E</td><td class="l">Front rise, incl. waistband</td><td class="">31</td><td class="base">32</td><td class="">33</td><td class="">34</td><td>0.5</td></tr><tr><td class="c">F</td><td class="l">Back rise, incl. waistband</td><td class="">40</td><td class="base">41</td><td class="">42</td><td class="">43</td><td>0.5</td></tr><tr><td class="c">G</td><td class="l">Thigh, 2.5 cm below crotch (flat)</td><td class="">32</td><td class="base">33.5</td><td class="">35</td><td class="">36.5</td><td>0.5</td></tr><tr><td class="c">H</td><td class="l">Knee, 35 cm below crotch (flat)</td><td class="">25</td><td class="base">26</td><td class="">27</td><td class="">28</td><td>0.5</td></tr><tr><td class="c">I</td><td class="l">Leg opening (flat)</td><td class="">24.5</td><td class="base">25.5</td><td class="">26.5</td><td class="">27.5</td><td>0.5</td></tr><tr><td class="c">J</td><td class="l">Inseam, crotch to hem</td><td class="">76</td><td class="base">78</td><td class="">80</td><td class="">82</td><td>1</td></tr><tr><td class="c">K</td><td class="l">Outseam, top of waistband to hem</td><td class="">104</td><td class="base">107</td><td class="">110</td><td class="">113</td><td>1</td></tr><tr><td class="c">L</td><td class="l">Hem height (turned, twin needle)</td><td class="">3</td><td class="base">3</td><td class="">3</td><td class="">3</td><td>0.2</td></tr></tbody>
+  </table>
+  <p class="note">Sample size: <b>M</b> (shaded). Measurements are a starting point for a relaxed unisex fit. Manufacturer to confirm against their own block and grading, and flag anything that doesn't suit the fabric. Final measurements are approved on the fit sample.</p></div>
+    <div class="side">
+      <h4>Colourways</h4>
+  <div class="cw"><div class="sw"><div class="chip" style="background:#1B1B1B"></div><div><b>Black</b><br><span>Embroidery: Stone (off-white) + cobalt dot</span></div></div><div class="sw"><div class="chip" style="background:repeating-linear-gradient(45deg,#9EA1A3 0 2px,#B3B6B8 2px 4px)"></div><div><b>Grey marl</b><br><span>Embroidery: Black + cobalt dot</span></div></div><div class="sw"><div class="chip" style="background:#4A3428"></div><div><b>Brown</b><br><span>Embroidery: Stone (off-white) + cobalt dot</span></div></div></div>
+      <div class="box"><h4>Embroidery</h4><p>LT mark, 4 cm wide, flat satin stitch. Same thread colours as the crewneck so the set matches.</p></div>
+      <div class="box"><h4>Fit notes</h4><p>Relaxed through the hip and thigh, then straight down to the hem. The hem should fall cleanly onto the shoe, not gather or bunch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">LY-003 Hoodie · Design</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>LY-003</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>6</div>
+    </div>
+  </header>
+  <div class="two">
+    <div class="flats"><figure><svg viewBox="0 -40 300 370" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 L62 48 L22 250 L18 280 L54 284 L58 254 L80 128 L80 318 L220 318 L220 128 L242 254 L246 284 L282 280 L278 250 L238 48 L188 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M64 50 Q78 88 80 128"/><path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M236 50 Q222 88 220 128"/>
+  <line x1="80" y1="292" x2="220" y2="292" fill="none" stroke="#1B1B1B" stroke-width="1"/>
+  <line x1="89" y1="294" x2="89" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="101" y1="294" x2="101" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="113" y1="294" x2="113" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="125" y1="294" x2="125" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="137" y1="294" x2="137" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="149" y1="294" x2="149" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="161" y1="294" x2="161" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="173" y1="294" x2="173" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="185" y1="294" x2="185" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="197" y1="294" x2="197" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="209" y1="294" x2="209" y2="316" stroke="#1B1B1B" stroke-width="0.4"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M22 250 L58 254"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M278 250 L242 254"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 Q94 -22 150 -30 Q206 -22 188 30 Q170 50 150 62 Q130 50 112 30 Z"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M124 36 Q118 -8 150 -14 Q182 -8 176 36 L150 62 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M128 40 L150 62 L172 40"/>
+  <circle cx="141" cy="52" r="2.2" fill="#fff" stroke="#1B1B1B"/><circle cx="159" cy="52" r="2.2" fill="#fff" stroke="#1B1B1B"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="2.4" d="M141 52 L138 112 M159 52 L162 112"/>
+  <rect x="136" y="112" width="4" height="9" fill="#1B1B1B"/><rect x="160" y="112" width="4" height="9" fill="#1B1B1B"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M100 200 L200 200 L214 282 L86 282 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M100 200 L86 282 M200 200 L214 282"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M104 204 L196 204"/>
+  <g transform="translate(142 142) scale(0.16)"><path d="M18 14 H82 M50 14 V86 H82" fill="none" stroke="#1B1B1B" stroke-width="11"/><circle cx="24" cy="80" r="8" fill="#3B4CCA"/></g>
+  <g><circle cx="108" cy="-6" r="7" fill="#3B4CCA"/><text x="108" y="-2.8" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">1</text></g><g><circle cx="130" cy="92" r="7" fill="#3B4CCA"/><text x="130" y="95.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">2</text></g><g><circle cx="172" cy="150" r="7" fill="#3B4CCA"/><text x="172" y="153.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">3</text></g><g><circle cx="150" cy="242" r="7" fill="#3B4CCA"/><text x="150" y="245.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">4</text></g><g><circle cx="150" cy="306" r="7" fill="#3B4CCA"/><text x="150" y="309.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">5</text></g><g><circle cx="36" cy="268" r="7" fill="#3B4CCA"/><text x="36" y="271.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">6</text></g>
+</svg><figcaption>Front</figcaption></figure><figure><svg viewBox="0 -40 300 370" width="100%">
+  
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 L62 48 L22 250 L18 280 L54 284 L58 254 L80 128 L80 318 L220 318 L220 128 L242 254 L246 284 L282 280 L278 250 L238 48 L188 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M64 50 Q78 88 80 128"/><path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M236 50 Q222 88 220 128"/>
+  <line x1="80" y1="292" x2="220" y2="292" fill="none" stroke="#1B1B1B" stroke-width="1"/>
+  <line x1="89" y1="294" x2="89" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="101" y1="294" x2="101" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="113" y1="294" x2="113" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="125" y1="294" x2="125" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="137" y1="294" x2="137" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="149" y1="294" x2="149" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="161" y1="294" x2="161" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="173" y1="294" x2="173" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="185" y1="294" x2="185" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="197" y1="294" x2="197" y2="316" stroke="#1B1B1B" stroke-width="0.4"/><line x1="209" y1="294" x2="209" y2="316" stroke="#1B1B1B" stroke-width="0.4"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="1" d="M22 250 L58 254"/><path fill="none" stroke="#1B1B1B" stroke-width="1" d="M278 250 L242 254"/>
+  <path fill="#fff" stroke="#1B1B1B" stroke-width="1.6" stroke-linejoin="round" d="M112 30 Q94 -22 150 -30 Q206 -22 188 30 Q150 44 112 30 Z"/>
+  <path fill="none" stroke="#1B1B1B" stroke-width="0.9" stroke-dasharray="3 2.5" d="M150 -30 L150 38"/>
+  <g><circle cx="166" cy="0" r="7" fill="#3B4CCA"/><text x="166" y="3.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="Inter, sans-serif">7</text></g>
+</svg><figcaption>Back</figcaption></figure></div>
+    <div class="side">
+      <h4>Construction details</h4>
+      <ol class="det"><li>Double-layer hood (self-lined), crossover at centre front neck. Structured, so it holds its shape.</li><li>Flat cotton drawcord (1.2 cm), colour-matched, with matt metal tips, through matt metal eyelets.</li><li><b>LT mark embroidered</b> at centre chest: 6.5 cm wide, centre 22 cm below HPS. Dot in cobalt thread.</li><li>Kangaroo pocket in self-fabric, twin-needle topstitch, bartacks at pocket openings.</li><li>Hem rib 7 cm, 1×1 rib.</li><li>Cuff rib 7 cm, 1×1 rib. Dropped shoulder, seams overlocked and coverstitched.</li><li>Centre-back hood seam, coverstitched. Main label at centre back neck; care label in left side seam.</li></ol>
+      
+  <div class="box">
+    <h4>Fabric</h4>
+    <p><b>Main:</b> 100% cotton loopback (French terry), target <b>450–480 gsm</b>, brushed or unbrushed back to be confirmed on swatch. Pre-shrunk / garment-washed; max. shrinkage 3% length and width after 5 washes.</p>
+    <p><b>Rib:</b> 1×1 rib, 95% cotton / 5% elastane, heavyweight, dyed to match body colour.</p>
+  </div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">LY-003 Hoodie · Measurements & colours</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>LY-003</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>7</div>
+    </div>
+  </header>
+  <div class="two">
+    <div>
+  <table class="pom">
+    <thead><tr><th>POM</th><th class="l">Description (cm)</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>Tol ±</th></tr></thead>
+    <tbody><tr><td class="c">A</td><td class="l">Body length, HPS to hem</td><td class="">70</td><td class="base">72</td><td class="">74</td><td class="">76</td><td>1</td></tr><tr><td class="c">B</td><td class="l">Chest width, 2 cm below armhole (flat)</td><td class="">57</td><td class="base">60</td><td class="">63</td><td class="">66</td><td>1</td></tr><tr><td class="c">C</td><td class="l">Hem width, rib relaxed (flat)</td><td class="">49</td><td class="base">52</td><td class="">55</td><td class="">58</td><td>1</td></tr><tr><td class="c">D</td><td class="l">Shoulder width, seam to seam</td><td class="">53</td><td class="base">55</td><td class="">57</td><td class="">59</td><td>1</td></tr><tr><td class="c">E</td><td class="l">Sleeve length, shoulder seam to cuff end</td><td class="">60</td><td class="base">61</td><td class="">62</td><td class="">63</td><td>1</td></tr><tr><td class="c">F</td><td class="l">Armhole, straight (flat)</td><td class="">26</td><td class="base">27</td><td class="">28</td><td class="">29</td><td>0.5</td></tr><tr><td class="c">G</td><td class="l">Bicep width, 2 cm below armhole (flat)</td><td class="">23</td><td class="base">24</td><td class="">25</td><td class="">26</td><td>0.5</td></tr><tr><td class="c">H</td><td class="l">Cuff width, relaxed (flat)</td><td class="">9</td><td class="base">9.5</td><td class="">10</td><td class="">10.5</td><td>0.5</td></tr><tr><td class="c">I</td><td class="l">Cuff / hem rib height</td><td class="">7</td><td class="base">7</td><td class="">7</td><td class="">7</td><td>0.3</td></tr><tr><td class="c">J</td><td class="l">Hood height, HPS to top of hood</td><td class="">36</td><td class="base">37</td><td class="">38</td><td class="">39</td><td>1</td></tr><tr><td class="c">K</td><td class="l">Hood width, at widest (flat)</td><td class="">25</td><td class="base">25.5</td><td class="">26</td><td class="">26.5</td><td>0.5</td></tr><tr><td class="c">L</td><td class="l">Kangaroo pocket width, at top</td><td class="">30</td><td class="base">31</td><td class="">32</td><td class="">33</td><td>0.5</td></tr><tr><td class="c">M</td><td class="l">Kangaroo pocket height</td><td class="">22</td><td class="base">22</td><td class="">23</td><td class="">23</td><td>0.5</td></tr><tr><td class="c">N</td><td class="l">Neck width, seam to seam</td><td class="">20</td><td class="base">20.5</td><td class="">21</td><td class="">21.5</td><td>0.5</td></tr></tbody>
+  </table>
+  <p class="note">Sample size: <b>M</b> (shaded). Measurements are a starting point for a relaxed unisex fit. Manufacturer to confirm against their own block and grading, and flag anything that doesn't suit the fabric. Final measurements are approved on the fit sample.</p></div>
+    <div class="side">
+      <h4>Colourways</h4>
+  <div class="cw"><div class="sw"><div class="chip" style="background:#1B1B1B"></div><div><b>Black</b><br><span>Embroidery: Stone (off-white) + cobalt dot</span></div></div><div class="sw"><div class="chip" style="background:repeating-linear-gradient(45deg,#9EA1A3 0 2px,#B3B6B8 2px 4px)"></div><div><b>Grey marl</b><br><span>Embroidery: Black + cobalt dot</span></div></div><div class="sw"><div class="chip" style="background:#4A3428"></div><div><b>Brown</b><br><span>Embroidery: Stone (off-white) + cobalt dot</span></div></div></div>
+      <div class="box"><h4>Embroidery</h4><p>LT mark, 6.5 cm wide, flat satin stitch. Supplier to send an embroidery strike-off for approval.</p></div>
+      <div class="box"><h4>Fit notes</h4><p>Relaxed and slightly boxy. Should sit just below the hip; the hood should stand up slightly on its own, not collapse flat.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">Labels, trims & packaging · All styles</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>ALL</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>8</div>
+    </div>
+  </header>
+  <div class="three">
+    <div class="box lab">
+      <h4>1. Main neck label</h4>
+      <div class="label-art main"><div class="wm sm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#E9E6DF" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><span>LONDON</span></div>
+      <p>Woven damask, black background, stone (off-white) text. Approx. 5 × 2 cm, end-folded, stitched at centre back neck on all four sides.</p>
+    </div>
+    <div class="box lab">
+      <h4>2. Size + care labels</h4>
+      <div class="label-art care"><b>M</b><span>100% COTTON<br>Machine wash 30°C inside out<br>Do not tumble dry<br>Cool iron, not on embroidery<br>Do not bleach · Do not dry clean<br>MADE IN [COUNTRY]</span></div>
+      <p>Size label: woven, under main label. Care label: printed satin, left side seam, 10 cm above hem. Include fibre content and country of origin (required for UK sale).</p>
+    </div>
+    <div class="box lab">
+      <h4>3. Numbered label (optional, to confirm)</h4>
+      <div class="label-art num"><span>No. ____</span><span>Began: ______________</span></div>
+      <p>Printed label inside the left side seam with a blank line the owner can write on with a fabric pen. Each piece numbered in sequence. <b>Please quote with and without this label.</b></p>
+    </div>
+  </div>
+  <div class="three" style="margin-top:14px">
+    <div class="box"><h4>Trims</h4><p>Drawcords: flat cotton, colour-matched, matt metal tips (gunmetal). Eyelets: matt metal (gunmetal). Elastic: 3.5 cm, enclosed in waistband. Thread: colour-matched polyester core-spun.</p></div>
+    <div class="box"><h4>Hang tag</h4><p>Heavy uncoated card, stone colour, LOYTH wordmark front, "Wear it like a beginning." on back. Attached with black cotton string at the main label. Artwork to follow.</p></div>
+    <div class="box"><h4>Packaging</h4><p>Each piece folded and packed in a recyclable polybag with suffocation warning and size sticker. Sets (LY-001 + LY-002) packed separately, matched by size and colour.</p></div>
+  </div>
+</section>
+
+<section class="page">
+  
+  <header class="hd">
+    <div class="hd-l"><div class="wm"><svg style="height:100%;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 100" role="img" aria-label="LOYTH"><title>LOYTH</title><clipPath id="cap"><rect x="0" y="0" width="498" height="100"/></clipPath><g clip-path="url(#cap)" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 0 V92 H62"/><circle cx="134" cy="50" r="42"/><path d="M211 -4 L248 50 L285 -4 M248 48 V100"/><path d="M312 8 H396 M354 8 V100"/><path d="M426 0 V100 M490 0 V100 M426 50 H490"/></g></svg>
+</div><div class="hd-t">Quotation & sample request</div></div>
+    <div class="hd-r">
+      <div><span>Style</span>ALL</div>
+      <div><span>Season</span>Drop 01</div>
+      <div><span>Fit</span>Relaxed unisex</div>
+      <div><span>Date</span>December 2026</div>
+      <div><span>Page</span>9</div>
+    </div>
+  </header>
+  <div class="two">
+    <div>
+      <h4>Please quote for</h4>
+      <table class="pom q">
+        <thead><tr><th class="l">Style</th><th>Colours</th><th>Sizes</th><th>Sample cost</th><th>Unit price at MOQ</th><th>MOQ per colour</th></tr></thead>
+        <tbody>
+          <tr><td class="l">LY-001 Crewneck</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
+          <tr><td class="l">LY-002 Straight-leg bottoms</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
+          <tr><td class="l">LY-003 Hoodie</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <h4 style="margin-top:18px">Please also confirm</h4>
+      <ol class="det"><li>Lead time for samples, and for bulk production after sample approval.</li><li>Fabric options you can offer at 450–480 gsm loopback, with swatches and lab dips for Black, Grey marl and Brown.</li><li>Price difference with and without the numbered inside label.</li><li>Embroidery strike-off cost and time.</li><li>Payment terms, and shipping cost to London, UK.</li></ol>
+    </div>
+    <div class="side">
+      <h4>Approval steps</h4>
+      <ol class="det"><li>Fabric swatches + lab dips (colour) approved.</li><li>Embroidery strike-off approved.</li><li>Fit sample in size M, all three styles, in one colour.</li><li>Wash test: 5 washes at 30°C, check shrinkage and shape.</li><li>Pre-production sample in each colour approved.</li><li>Bulk production.</li></ol>
+      <div class="box"><h4>Contact</h4><p>LOYTH, London<br>[YOUR NAME]<br>[EMAIL] · [PHONE]</p></div>
+    </div>
+  </div>
+</section></body></html>
