@@ -14,7 +14,7 @@ export function Hoodie({ fill = "#C9C4B9", line = "#AFA99D", ink = "#1B1B1B", si
   );
 }
 
-export function TrackTop({ fill = "#C9C4B9", line = "#AFA99D", ink = "#1B1B1B", size = 220 }) {
+export function Crewneck({ fill = "#C9C4B9", line = "#AFA99D", ink = "#1B1B1B", size = 220 }) {
   return (
     <svg width={size} height={size * 1.1} viewBox="0 0 200 220" aria-hidden="true">
       <path d="M66 30 L30 44 L8 152 L30 158 L46 96 L46 212 L154 212 L154 96 L170 158 L192 152 L170 44 L134 30 Q120 44 100 44 Q80 44 66 30 Z" fill={fill} />

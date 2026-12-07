@@ -1,5 +1,5 @@
 import SignupForm from "../components/SignupForm";
-import { Hoodie, TrackTop, StraightLeg } from "../components/Garments";
+import { Hoodie, Crewneck, StraightLeg } from "../components/Garments";
 
 export default function Home() {
   return (
@@ -26,15 +26,24 @@ export default function Home() {
         <section className="range" aria-labelledby="range-title">
           <div className="wrap">
             <p className="eyebrow muted">The first range</p>
-            <h2 id="range-title">Two pieces. Done right.</h2>
+            <h2 id="range-title">The set and the hoodie. Done right.</h2>
             <div className="cards">
               <article className="card">
                 <div className="art">
-                  <TrackTop fill="#2A2A2A" line="#444" ink="#F4F2ED" size={200} />
-                  <StraightLeg fill="#2A2A2A" line="#444" ink="#F4F2ED" size={110} />
+                  <figure>
+                    <Crewneck fill="#2A2A2A" line="#444" ink="#F4F2ED" size={200} />
+                    <figcaption>Crewneck</figcaption>
+                  </figure>
+                  <figure>
+                    <StraightLeg fill="#2A2A2A" line="#444" ink="#F4F2ED" size={110} />
+                    <figcaption>Straight-leg</figcaption>
+                  </figure>
                 </div>
                 <h3>The Set</h3>
-                <p>A matching top and straight-leg bottoms. Cut to sit right, from the shoulders to the hem.</p>
+                <p>
+                  A matching crewneck and straight-leg bottoms, in the same heavyweight cotton and the same colour. Wear
+                  them together as a tracksuit, or apart.
+                </p>
               </article>
               <article className="card">
                 <div className="art">
@@ -87,8 +96,8 @@ export default function Home() {
                 It&rsquo;s in the ones who get up and go again.
               </p>
               <p>
-                That&rsquo;s why we&rsquo;re starting with just two pieces, the set and the hoodie, and doing them
-                right. Heavyweight cotton that holds its shape. A clean straight-leg cut, no cuffs. Every logo
+                That&rsquo;s why we&rsquo;re starting with just the set (a matching crewneck and straight-leg
+                bottoms) and the hoodie, and doing them right. Heavyweight cotton that holds its shape. A clean straight-leg cut, no cuffs. Every logo
                 embroidered, never printed.
               </p>
               <p className="story-close">
