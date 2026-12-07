@@ -8,7 +8,7 @@ const { chromium } = require("playwright");
 
 const OUT = __dirname;
 const DATE = "December 2026";
-const VERSION = "v3 (tops + bottoms size guide)";
+const VERSION = "v4 (flare bottoms added)";
 
 const INK = "#1B1B1B";
 const COBALT = "#3B4CCA";
@@ -81,6 +81,33 @@ const pantsOutline = `
   <path ${S} d="M40 14 L200 14 L204 120 L200 392 L128 392 L120 156 L112 392 L40 392 L36 120 Z"/>
   <rect x="40" y="14" width="160" height="26" ${S}/>
   <line x1="40" y1="380" x2="112" y2="380" ${SEAM}/><line x1="128" y1="380" x2="200" y2="380" ${SEAM}/>`;
+
+const flareOutline = `
+  <path ${S} d="M40 14 L200 14 L204 120 L192 262 L214 392 L128 392 L124 262 L120 156 L116 262 L112 392 L26 392 L48 262 L36 120 Z"/>
+  <rect x="40" y="14" width="160" height="26" ${S}/>
+  <line x1="27" y1="380" x2="112" y2="380" ${SEAM}/><line x1="128" y1="380" x2="213" y2="380" ${SEAM}/>
+  <path fill="none" stroke="#fff" stroke-width="3" d="M28.5 391 L31 372 M211.5 391 L209 372"/>
+  <path ${THIN} d="M26 392 L31 371 L36 392 M214 392 L209 371 L204 392"/>
+  <rect x="29" y="368" width="4" height="3" fill="${LINE}"/><rect x="207" y="368" width="4" height="3" fill="${LINE}"/>`;
+
+const flareFront = `<svg viewBox="0 0 240 400" width="100%">
+  ${flareOutline}
+  <circle cx="112" cy="27" r="2.2" fill="#fff" stroke="${LINE}"/><circle cx="128" cy="27" r="2.2" fill="#fff" stroke="${LINE}"/>
+  <path fill="none" stroke="${LINE}" stroke-width="2.2" d="M112 27 Q108 50 106 78 M128 27 Q132 50 134 80"/>
+  <rect x="104" y="78" width="4" height="8" fill="${LINE}"/><rect x="132" y="80" width="4" height="8" fill="${LINE}"/>
+  <path ${THIN} d="M42 42 L54 104"/><path ${THIN} d="M198 42 L186 104"/>
+  <path ${SEAM} d="M120 40 L120 156"/>
+  ${flatMark(162, 84, 12)}
+  ${callout(60, 27, 1)}${callout(120, 104, 2)}${callout(38, 74, 3)}${callout(178, 84, 4)}${callout(84, 262, 5)}${callout(70, 380, 6)}${callout(18, 362, 7)}
+</svg>`;
+
+const flareBack = `<svg viewBox="0 0 240 400" width="100%">
+  ${flareOutline}
+  <path ${SEAM} d="M120 40 L120 156"/>
+  <rect x="140" y="62" width="42" height="46" ${S}/>
+  <path ${SEAM} d="M143 66 L179 66"/>
+  ${callout(161, 124, 8)}
+</svg>`;
 
 const pantsFront = `<svg viewBox="0 0 240 400" width="100%">
   ${pantsOutline}
@@ -174,6 +201,22 @@ const header = (title, styleNo, page) => `
   </header>`;
 
 const TOPS_NOTE = "<b>Chest (B) and body length (A) are fixed</b> from the LOYTH size guide (half chest 63/65/67/69 cm, length 66/68/70/72 cm) and must be kept. Other measurements are a starting point to suit that body; manufacturer to adjust and confirm on the fit sample.";
+const flarePOM = [
+  ["A", "Waist, relaxed (flat)", [35, 37, 39, 41], 1],
+  ["B", "Waist, fully stretched (flat)", [49, 51, 53, 55], 1],
+  ["C", "Waistband height", [4.5, 4.5, 4.5, 4.5], 0.3],
+  ["D", "Hip, 18 cm below top of waistband (flat)", [51, 53.5, 56, 58.5], 1],
+  ["E", "Front rise, incl. waistband", [30, 30, 30.5, 30.5], 0.5],
+  ["F", "Back rise, incl. waistband", [39, 40, 41, 42], 0.5],
+  ["G", "Thigh, 2.5 cm below crotch (flat)", [30.5, 31.5, 32.5, 33.5], 0.5],
+  ["H", "Knee, 35 cm below crotch (flat)", [21, 22, 23, 24], 0.5],
+  ["I", "Leg opening (flat)", [29, 30, 31, 32], 0.5],
+  ["J", "Inseam, crotch to hem", [78.5, 81.5, 84, 85], 1],
+  ["K", "Outseam, top of waistband to hem", [108.5, 111.5, 114, 115.5], 1],
+  ["L", "Hem height (turned, twin needle)", [3, 3, 3, 3], 0.2],
+  ["M", "Side slit at hem, height", [8, 8, 8, 8], 0.3],
+];
+const FLARE_NOTE = "<b>Waist (A) is fixed</b> from the LOYTH size guide and matches LY-002. Inseam (J) follows a long flare length so the hem stacks on the shoe. The flare comes from the knee (H) being narrower than the leg opening (I); manufacturer to confirm the shape on the fit sample.";
 const PANTS_NOTE = "<b>Waist (A), outseam (K) and inseam (J) are fixed</b> from the LOYTH size guide (half waist 35/37/39/41 cm, length 107/108/109/110 cm, inside leg 77/78/79/80 cm) and must be kept. Other measurements are a starting point for a relaxed straight leg; manufacturer to adjust and confirm on the fit sample.";
 const pomTable = (rows, extra = "") => `
   <table class="pom">
@@ -217,12 +260,13 @@ pages.push(`
   <div class="cv-top">
     <div class="cv-wm">${wordmark}</div>
     <p class="eyebrow">Tech pack · Drop 01</p>
-    <h1>Tracksuit set &amp; hoodie</h1>
-    <p class="lede">Three garments in one heavyweight cotton, cut to a relaxed unisex fit. The crewneck and straight-leg bottoms are sold together as a matching set.</p>
+    <h1>Tracksuit sets &amp; hoodie</h1>
+    <p class="lede">Four styles in one heavyweight cotton, cut to a relaxed unisex fit. The crewneck is sold as a matching set with either the straight-leg or the flare bottoms.</p>
   </div>
   <div class="cv-grid">
     <div class="cv-card"><div class="cv-art">${crewFront}</div><b>LY-001</b> Crewneck</div>
-    <div class="cv-card"><div class="cv-art">${pantsFront}</div><b>LY-002</b> Straight-leg bottoms</div>
+    <div class="cv-card"><div class="cv-art">${pantsFront}</div><b>LY-002</b> Straight-leg</div>
+    <div class="cv-card"><div class="cv-art">${flareFront}</div><b>LY-004</b> Flare</div>
     <div class="cv-card"><div class="cv-art">${hoodFront}</div><b>LY-003</b> Hoodie</div>
     <div class="cv-info">
       <div><span>Brand</span>LOYTH, London</div>
@@ -307,10 +351,47 @@ pages.push(`
   </div>
 </section>`);
 
+// Flare bottoms
+pages.push(`
+<section class="page">
+  ${header("LY-004 Flare bottoms · Design", "LY-004", 6)}
+  <div class="two">
+    <div class="flats pants"><figure>${flareFront}<figcaption>Front</figcaption></figure><figure>${flareBack}<figcaption>Back</figcaption></figure></div>
+    <div class="side">
+      <h4>Construction details</h4>
+      ${details([
+        "Waistband 4.5 cm, enclosed elastic (3.5 cm) with self-fabric cover. Same as LY-002.",
+        "Flat cotton drawcord (1 cm), colour-matched, matt metal tips, two metal eyelets at centre front. Stitched at centre back.",
+        "Two side-seam pockets, 17 cm opening, pocket bags in self-fabric.",
+        "<b>LT mark embroidered</b> on wearer's left front thigh: 4 cm wide, centre 10 cm below waistband and 8 cm from side seam.",
+        "<b>Flare leg:</b> relaxed at the hip, slimmer through the thigh and knee, then widening evenly from the knee to the hem. No cuffs, no ankle elastic.",
+        "Hem turned 3 cm, twin-needle coverstitch. Cut long so the hem stacks on the shoe.",
+        "<b>Side slit at hem:</b> 8 cm on the outside seam of each leg, edges turned and coverstitched, bartack at the top.",
+        "One back patch pocket on wearer's right, 14 × 15 cm, twin-needle topstitch.",
+      ])}
+      ${fabricBox(MAIN_FABRIC, "Not used on this style.")}
+      <p class="note">Same fabric and colours as LY-001 and LY-002, so it can be sold as a set with the crewneck too.</p>
+    </div>
+  </div>
+</section>`);
+
+pages.push(`
+<section class="page">
+  ${header("LY-004 Flare bottoms · Measurements & colours", "LY-004", 7)}
+  <div class="two">
+    <div>${pomTable(flarePOM, FLARE_NOTE)}</div>
+    <div class="side">
+      <h4>Colourways</h4>${colourRow()}
+      <div class="box"><h4>Embroidery</h4><p>LT mark, 4 cm wide, flat satin stitch. Same thread colours as the other styles.</p></div>
+      <div class="box"><h4>Fit notes</h4><p>Close but not tight through the thigh and knee, then a clear flare to the hem. The hem should stack gently on the shoe and the slit should open slightly over the shoe. Not a wide-leg or bootcut jean shape.</p></div>
+    </div>
+  </div>
+</section>`);
+
 // Hoodie
 pages.push(`
 <section class="page">
-  ${header("LY-003 Hoodie · Design", "LY-003", 6)}
+  ${header("LY-003 Hoodie · Design", "LY-003", 8)}
   <div class="two">
     <div class="flats"><figure>${hoodFront}<figcaption>Front</figcaption></figure><figure>${hoodBack}<figcaption>Back</figcaption></figure></div>
     <div class="side">
@@ -331,7 +412,7 @@ pages.push(`
 
 pages.push(`
 <section class="page">
-  ${header("LY-003 Hoodie · Measurements & colours", "LY-003", 7)}
+  ${header("LY-003 Hoodie · Measurements & colours", "LY-003", 9)}
   <div class="two">
     <div>${pomTable(hoodPOM, TOPS_NOTE)}</div>
     <div class="side">
@@ -345,7 +426,7 @@ pages.push(`
 // Labels, trims, packaging
 pages.push(`
 <section class="page">
-  ${header("Labels, trims & packaging · All styles", "ALL", 8)}
+  ${header("Labels, trims & packaging · All styles", "ALL", 10)}
   <div class="three">
     <div class="box lab">
       <h4>1. Main neck label</h4>
@@ -366,14 +447,14 @@ pages.push(`
   <div class="three" style="margin-top:14px">
     <div class="box"><h4>Trims</h4><p>Drawcords: flat cotton, colour-matched, matt metal tips (gunmetal). Eyelets: matt metal (gunmetal). Elastic: 3.5 cm, enclosed in waistband. Thread: colour-matched polyester core-spun.</p></div>
     <div class="box"><h4>Hang tag</h4><p>Heavy uncoated card, stone colour, LOYTH wordmark front, "Wear it like a beginning." on back. Attached with black cotton string at the main label. Artwork to follow.</p></div>
-    <div class="box"><h4>Packaging</h4><p>Each piece folded and packed in a recyclable polybag with suffocation warning and size sticker. Sets (LY-001 + LY-002) packed separately, matched by size and colour.</p></div>
+    <div class="box"><h4>Packaging</h4><p>Each piece folded and packed in a recyclable polybag with suffocation warning and size sticker. Sets (LY-001 + LY-002 or LY-004) packed separately, matched by size and colour.</p></div>
   </div>
 </section>`);
 
 // Quote & sample request
 pages.push(`
 <section class="page">
-  ${header("Quotation & sample request", "ALL", 9)}
+  ${header("Quotation & sample request", "ALL", 11)}
   <div class="two">
     <div>
       <h4>Please quote for</h4>
@@ -382,6 +463,7 @@ pages.push(`
         <tbody>
           <tr><td class="l">LY-001 Crewneck</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
           <tr><td class="l">LY-002 Straight-leg bottoms</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
+          <tr><td class="l">LY-004 Flare bottoms</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
           <tr><td class="l">LY-003 Hoodie</td><td>3</td><td>S–XL</td><td></td><td></td><td></td></tr>
         </tbody>
       </table>
@@ -399,7 +481,7 @@ pages.push(`
       ${details([
         "Fabric swatches + lab dips (colour) approved.",
         "Embroidery strike-off approved.",
-        "Fit sample in size M, all three styles, in one colour.",
+        "Fit sample in size M, all four styles, in one colour.",
         "Wash test: 5 washes at 30°C, check shrinkage and shape.",
         "Pre-production sample in each colour approved.",
         "Bulk production.",
@@ -453,9 +535,9 @@ figcaption { margin-top: 4px; font-weight: 600; letter-spacing: 0.15em; text-tra
 .chip { width: 34px; height: 34px; border-radius: 4px; border: 1px solid #bbb; flex: 0 0 auto; }
 .cover { background: #E9E6DF; justify-content: space-between; }
 .cv-wm { height: 34px; }
-.cv-grid { display: grid; grid-template-columns: 1fr 0.8fr 1fr 1.1fr; gap: 16px; align-items: end; }
+.cv-grid { display: grid; grid-template-columns: 1fr 0.72fr 0.72fr 1fr 1.05fr; gap: 16px; align-items: end; }
 .cv-card { background: #fff; border-radius: 6px; padding: 12px; text-align: center; font-size: 11px; }
-.cv-art { height: 300px; display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
+.cv-art { height: 250px; display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
 .cv-art svg { height: 100%; width: auto; }
 .cv-info { display: flex; flex-direction: column; gap: 7px; font-size: 11px; font-weight: 600; }
 .cv-info span { display: block; font-weight: 500; font-size: 8.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #6A655C; }
