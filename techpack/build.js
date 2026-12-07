@@ -8,7 +8,7 @@ const { chromium } = require("playwright");
 
 const OUT = __dirname;
 const DATE = "December 2026";
-const VERSION = "v1 (for quotation and first samples)";
+const VERSION = "v2 (tops size guide updated)";
 
 const INK = "#1B1B1B";
 const COBALT = "#3B4CCA";
@@ -111,13 +111,13 @@ const colours = [
 const sizes = ["S", "M", "L", "XL"];
 
 const crewPOM = [
-  ["A", "Body length, HPS to hem", [68, 70, 72, 74], 1],
-  ["B", "Chest width, 2 cm below armhole (flat)", [56, 59, 62, 65], 1],
-  ["C", "Hem width, rib relaxed (flat)", [48, 51, 54, 57], 1],
-  ["D", "Shoulder width, seam to seam", [52, 54, 56, 58], 1],
-  ["E", "Sleeve length, shoulder seam to cuff end", [60, 61, 62, 63], 1],
-  ["F", "Armhole, straight (flat)", [25, 26, 27, 28], 0.5],
-  ["G", "Bicep width, 2 cm below armhole (flat)", [22, 23, 24, 25], 0.5],
+  ["A", "Body length, HPS to hem", [66, 68, 70, 72], 1],
+  ["B", "Chest width, 2 cm below armhole (flat)", [63, 65, 67, 69], 1],
+  ["C", "Hem width, rib relaxed (flat)", [54, 56, 58, 60], 1],
+  ["D", "Shoulder width, seam to seam", [56, 58, 60, 62], 1],
+  ["E", "Sleeve length, shoulder seam to cuff end", [58, 59, 60, 61], 1],
+  ["F", "Armhole, straight (flat)", [27, 28, 29, 30], 0.5],
+  ["G", "Bicep width, 2 cm below armhole (flat)", [24, 25, 26, 27], 0.5],
   ["H", "Cuff width, relaxed (flat)", [9, 9.5, 10, 10.5], 0.5],
   ["I", "Cuff height", [7, 7, 7, 7], 0.3],
   ["J", "Hem rib height", [7, 7, 7, 7], 0.3],
@@ -127,18 +127,18 @@ const crewPOM = [
 ];
 
 const hoodPOM = [
-  ["A", "Body length, HPS to hem", [70, 72, 74, 76], 1],
-  ["B", "Chest width, 2 cm below armhole (flat)", [57, 60, 63, 66], 1],
-  ["C", "Hem width, rib relaxed (flat)", [49, 52, 55, 58], 1],
-  ["D", "Shoulder width, seam to seam", [53, 55, 57, 59], 1],
-  ["E", "Sleeve length, shoulder seam to cuff end", [60, 61, 62, 63], 1],
-  ["F", "Armhole, straight (flat)", [26, 27, 28, 29], 0.5],
-  ["G", "Bicep width, 2 cm below armhole (flat)", [23, 24, 25, 26], 0.5],
+  ["A", "Body length, HPS to hem", [66, 68, 70, 72], 1],
+  ["B", "Chest width, 2 cm below armhole (flat)", [63, 65, 67, 69], 1],
+  ["C", "Hem width, rib relaxed (flat)", [54, 56, 58, 60], 1],
+  ["D", "Shoulder width, seam to seam", [56, 58, 60, 62], 1],
+  ["E", "Sleeve length, shoulder seam to cuff end", [58, 59, 60, 61], 1],
+  ["F", "Armhole, straight (flat)", [27, 28, 29, 30], 0.5],
+  ["G", "Bicep width, 2 cm below armhole (flat)", [24, 25, 26, 27], 0.5],
   ["H", "Cuff width, relaxed (flat)", [9, 9.5, 10, 10.5], 0.5],
   ["I", "Cuff / hem rib height", [7, 7, 7, 7], 0.3],
   ["J", "Hood height, HPS to top of hood", [36, 37, 38, 39], 1],
   ["K", "Hood width, at widest (flat)", [25, 25.5, 26, 26.5], 0.5],
-  ["L", "Kangaroo pocket width, at top", [30, 31, 32, 33], 0.5],
+  ["L", "Kangaroo pocket width, at top", [31, 32, 33, 34], 0.5],
   ["M", "Kangaroo pocket height", [22, 22, 23, 23], 0.5],
   ["N", "Neck width, seam to seam", [20, 20.5, 21, 21.5], 0.5],
 ];
@@ -173,7 +173,8 @@ const header = (title, styleNo, page) => `
     </div>
   </header>`;
 
-const pomTable = (rows) => `
+const TOPS_NOTE = "<b>Chest (B) and body length (A) are fixed</b> from the LOYTH size guide (half chest 63/65/67/69 cm, length 66/68/70/72 cm) and must be kept. Other measurements are a starting point to suit that body; manufacturer to adjust and confirm on the fit sample.";
+const pomTable = (rows, extra = "") => `
   <table class="pom">
     <thead><tr><th>POM</th><th class="l">Description (cm)</th>${sizes.map((s) => `<th>${s}</th>`).join("")}<th>Tol ±</th></tr></thead>
     <tbody>${rows
@@ -183,7 +184,7 @@ const pomTable = (rows) => `
       )
       .join("")}</tbody>
   </table>
-  <p class="note">Sample size: <b>M</b> (shaded). Measurements are a starting point for a relaxed unisex fit. Manufacturer to confirm against their own block and grading, and flag anything that doesn't suit the fabric. Final measurements are approved on the fit sample.</p>`;
+  ${extra ? `<p class="note">${extra}</p>` : ""}<p class="note">Sample size: <b>M</b> (shaded). Measurements are a starting point for a relaxed unisex fit. Manufacturer to confirm against their own block and grading, and flag anything that doesn't suit the fabric. Final measurements are approved on the fit sample.</p>`;
 
 const colourRow = () => `
   <div class="cw">${colours
@@ -260,7 +261,7 @@ pages.push(`
 <section class="page">
   ${header("LY-001 Crewneck · Measurements & colours", "LY-001", 3)}
   <div class="two">
-    <div>${pomTable(crewPOM)}</div>
+    <div>${pomTable(crewPOM, TOPS_NOTE)}</div>
     <div class="side">
       <h4>Colourways</h4>${colourRow()}
       <div class="box"><h4>Embroidery</h4><p>LT mark, 5.5 cm wide, flat satin stitch, density to suit heavy fabric. Use backing that does not show through or pucker. Supplier to send an embroidery strike-off for approval.</p></div>
@@ -331,7 +332,7 @@ pages.push(`
 <section class="page">
   ${header("LY-003 Hoodie · Measurements & colours", "LY-003", 7)}
   <div class="two">
-    <div>${pomTable(hoodPOM)}</div>
+    <div>${pomTable(hoodPOM, TOPS_NOTE)}</div>
     <div class="side">
       <h4>Colourways</h4>${colourRow()}
       <div class="box"><h4>Embroidery</h4><p>LT mark, 6.5 cm wide, flat satin stitch. Supplier to send an embroidery strike-off for approval.</p></div>
